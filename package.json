@@ -1,0 +1,24 @@
+{
+  "name": "apply",
+  "version": "1.0.0",
+  "main": "index.js",
+  "module": "module",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "ejs": "^3.1.10",
+    "ejs-locals": "^1.0.2",
+    "email-templates": "^13.0.1",
+    "express": "^5.2.1",
+    "multer": "^2.1.1",
+    "nodemailer": "^8.0.3",
+    "nodemon": "^3.1.14",
+    "p-limit": "^7.3.0"
+  }
+}
